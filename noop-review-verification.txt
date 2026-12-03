@@ -1,1 +1,1 @@
-Noop webhook review verification.
+Workspace automatic review verification.
